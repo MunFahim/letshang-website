@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Your LetsHang email address is confirmed." />
+  <meta name="theme-color" content="#f2f7f3" />
+  <meta name="robots" content="noindex" />
+  <title>Email confirmed — LetsHang</title>
+  <style>
+    @font-face {
+      font-family: 'Inter';
+      src: url('./assets/fonts/inter-latin.woff2') format('woff2');
+      font-style: normal;
+      font-weight: 100 900;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Plus Jakarta Sans';
+      src: url('./assets/fonts/plus-jakarta-sans-latin.woff2') format('woff2');
+      font-style: normal;
+      font-weight: 200 800;
+      font-display: swap;
+    }
+    :root {
+      --bg: #f2f7f3;
+      --surface: #ffffff;
+      --ink: #123b4f;
+      --muted: #5f7480;
+      --green: #0f9d8a;
+      --green-dark: #0b6e64;
+      --line: #d8e8e5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: linear-gradient(135deg, #f2f7f3 0%, #e8f5f2 55%, #dff3ee 100%);
+      color: var(--ink);
+      font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      width: min(560px, 100%);
+      padding: 42px;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: var(--surface);
+      box-shadow: 0 24px 60px rgba(18, 59, 79, 0.12);
+      text-align: center;
+    }
+    .logo {
+      width: 112px;
+      height: 112px;
+      object-fit: contain;
+      border-radius: 24px;
+    }
+    .brand {
+      margin: 14px 0 28px;
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 14px;
+      color: var(--green-dark);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before {
+      content: '✓';
+      display: grid;
+      place-items: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #e8f5f2;
+      font-size: 13px;
+    }
+    h1 {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: clamp(2rem, 6vw, 3rem);
+      line-height: 1.08;
+      letter-spacing: -0.05em;
+    }
+    p {
+      margin: 18px auto 0;
+      max-width: 420px;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.7;
+    }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      margin-top: 30px;
+      padding: 0 22px;
+      border-radius: 12px;
+      background: var(--green);
+      color: #ffffff;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .button:hover { background: var(--green-dark); }
+    .footer {
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 520px) {
+      body { padding: 16px; }
+      main { padding: 30px 22px; border-radius: 22px; }
+      .logo { width: 92px; height: 92px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="logo" src="./assets/newlogo_notext.jpeg" alt="" width="112" height="112" />
+    <div class="brand">LetsHang</div>
+    <p class="eyebrow">Email confirmed</p>
+    <h1>You’re all set.</h1>
+    <p>Your email address has been confirmed. You can now sign in to LetsHang and start meaningful conversations.</p>
+    <a class="button" href="./index.html">Back to LetsHang <span aria-hidden="true">&nbsp;→</span></a>
+    <div class="footer">LetsHang — meaningful conversations.</div>
+  </main>
+</body>
+</html>

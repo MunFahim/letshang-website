@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Confirm your LetsHang email</title>
+  </head>
+  <body style="margin:0;padding:0;background:#f2f7f3;font-family:Arial,Helvetica,sans-serif;color:#123b4f;">
+    <!-- Keep ConfirmationURL: Supabase must verify the token before redirecting to confirmed.html. -->
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background:#f2f7f3;">
+      <tr>
+        <td align="center" style="padding:32px 16px;">
+          <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="max-width:560px;background:#ffffff;border:1px solid #d8e8e5;border-radius:18px;">
+            <tr>
+              <td style="padding:30px 28px 12px;">
+                <div style="font-size:24px;font-weight:700;letter-spacing:-0.5px;color:#0b6e64;">LetsHang</div>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:12px 28px 28px;">
+                <h1 style="margin:0 0 16px;font-size:28px;line-height:1.2;color:#123b4f;">Confirm your email address</h1>
+                <p style="margin:0 0 16px;font-size:16px;line-height:1.6;color:#5f7480;">
+                  Thanks for joining LetsHang. Confirm your email to start meaningful conversations.
+                </p>
+                <p style="margin:0 0 26px;font-size:16px;line-height:1.6;color:#5f7480;">
+                  Click the button below to confirm your address and finish creating your account.
+                </p>
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+                  <tr>
+                    <td align="center" style="border-radius:10px;background:#0f9d8a;">
+                      <a href="{{ .ConfirmationURL }}" style="display:inline-block;padding:14px 24px;font-size:16px;font-weight:700;color:#ffffff;text-decoration:none;border-radius:10px;">
+                        Confirm my email
+                      </a>
+                    </td>
+                  </tr>
+                </table>
+                <p style="margin:26px 0 0;font-size:14px;line-height:1.6;color:#5f7480;">
+                  If the button does not work, copy and paste this link into your browser:<br />
+                  <a href="{{ .ConfirmationURL }}" style="color:#0b6e64;word-break:break-all;">{{ .ConfirmationURL }}</a>
+                </p>
+                <p style="margin:26px 0 0;padding-top:20px;border-top:1px solid #d8e8e5;font-size:13px;line-height:1.6;color:#5f7480;">
+                  If you did not create a LetsHang account, you can safely ignore this email.
+                </p>
+              </td>
+            </tr>
+          </table>
+          <div style="margin-top:18px;font-size:12px;color:#5f7480;">LetsHang — meaningful conversations.</div>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
